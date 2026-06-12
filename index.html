@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Traspatio | Jardines Polinizadores</title>
+    <link rel="stylesheet" href="css/estilos.css">
+    <link rel="icon" href="img/logo.png">
+</head>
+<body>
+    <header class="cabecera">
+        <img src="img/logo.png" alt="Logo Traspatio" class="logo">
+        <h1>Jardines Polinizadores en Traspatio</h1>
+        <p>Aprende, construye y cuida tu jardín para la vida</p>
+    </header>
+
+    <!-- ✅ NOMBRES EXACTOS SEGÚN EL DOCUMENTO + AGREGADA GALERÍA -->
+    <nav class="menu">
+        <a href="#inicio">Inicio</a>
+        <a href="#catalogo">Catálogo de Plantas</a>
+        <a href="#construccion">Cómo construirlo</a>
+        <a href="#mantenimiento">Recomendaciones de cuidado</a>
+        <a href="#galeria">Galería</a>
+        <a href="#registro">Registro de Plantas</a>
+        <a href="#acerca">Acerca del proyecto</a>
+    </nav>
+
+    <section id="inicio" class="seccion">
+        <h2>🌿 Bienvenido</h2>
+        <p>Esta aplicación te guía paso a paso para crear espacios verdes en tu hogar que atraigan abejas, mariposas, colibríes y otros polinizadores. Ayudas al medio ambiente y embelleces tu espacio.</p>
+        <div class="imagen-principal">
+            <img src="img/jardin-ejemplo.jpeg" alt="Jardín en traspatio">
+        </div>
+    </section>
+
+    <section id="catalogo" class="seccion">
+        <h2>🌼 Catálogo de Plantas</h2>
+        <div id="lista-plantas" class="grid-plantas">
+        </div>
+    </section>
+
+    <section id="construccion" class="seccion">
+        <h2>🛠️ Guía de Construcción</h2>
+        <div class="contenido-lista">
+            <ol>
+                <li><strong>Elige el lugar:</strong> Zona con luz solar directa o semisombra, según la planta.</li>
+                <li><strong>Prepara el suelo:</strong> Mezcla tierra negra con abono orgánico de calidad para nutrir bien.</li>
+                <li><strong>Siembra:</strong> Coloca las plantas respetando distancias para que crezcan sin competir por espacio.</li>
+                <li><strong>Riego:</strong> Establece horarios (mañanas o tardes) para evitar evaporación rápida.</li>
+            </ol>
+        </div>
+    </section>
+
+    <section id="mantenimiento" class="seccion">
+        <h2>🧑‍🌾 Recomendaciones de Cuidado</h2>
+        <div class="contenido-lista">
+            <ul>
+                <li>🚫 No uses pesticidas ni químicos dañinos — matan a los polinizadores que quieres atraer.</li>
+                <li>🍂 Retira hojas secas o enfermas regularmente para evitar plagas y hongos.</li>
+                <li>💧 En temporada seca, aumenta el riego; en lluvias, reduce para evitar encharcamientos.</li>
+                <li>🌱 Agrega abono orgánico cada 2 o 3 meses para mantener el suelo fértil.</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- ✅ SECCIÓN DE GALERÍA AGREGADA (LO QUE TE FALTABA) -->
+    <section id="galeria" class="seccion">
+        <h2>📸 Galería</h2>
+        <p class="texto-intro">Ejemplos de jardines y la fauna que atraen.</p>
+        <div class="grid-galeria">
+            <div class="foto">
+                <img src="img/galeria1.jpg" alt="Jardín bonito">
+                <p>Jardín en casa</p>
+            </div>
+            <div class="foto">
+                <img src="img/galeria2.jpg" alt="Mariposa">
+                <p>Mariposa alimentándose</p>
+            </div>
+            <div class="foto">
+                <img src="img/galeria3.jpg" alt="Colibrí">
+                <p>Colibrí visitando flores</p>
+            </div>
+            <div class="foto">
+                <img src="img/galeria4.jpg" alt="Abeja">
+                <p>Abeja polinizando</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ✅ ESTRUCTURA DEL REGISTRO CORREGIDA (QUITADO ERROR DE ETIQUETA) -->
+    <section id="registro" class="seccion">
+        <h2>📝 Registro de Plantas</h2>
+        <div class="tarjeta-acerca">
+            <p>Aquí puedes llevar el control de las plantas que tienes en tu jardín. Llena los datos y presiona "Agregar".</p>
+            
+            <div class="formulario-registro">
+                <div class="campo">
+                    <label>Nombre de la planta:</label>
+                    <input type="text" id="nombre-planta" placeholder="Ej. Lavanda, Caléndula...">
+                </div>
+                
+                <div class="campo">
+                    <label>Fecha de plantación:</label>
+                    <input type="date" id="fecha-planta">
+                </div>
+
+                <div class="campo">
+                    <label>Ubicación / Lugar:</label>
+                    <input type="text" id="lugar-planta" placeholder="Ej. Cerca de la barda, Maceta 1...">
+                </div>
+
+                <div class="campo">
+                    <label>Observaciones / Cuidados:</label>
+                    <textarea id="obs-planta" placeholder="Ej. Requiere mucho sol, regar cada 2 días..."></textarea>
+                </div>
+
+                <button id="btn-agregar" class="boton-agregar">Agregar a mi registro</button>
+            </div>
+
+            <h3 style="margin-top: 2rem; color: #2e7d32;">📋 Mis plantas registradas:</h3>
+            <div id="lista-registro" class="lista-registros">
+                <p class="texto-vacio">Aún no has agregado ninguna planta.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="acerca" class="seccion">
+        <h2>ℹ️ Acerca del proyecto</h2>
+        <div class="tarjeta-acerca">
+            <p>Desarrollar una aplicación que permita informar, guiar y organizar la construcción y el mantenimiento de jardines polinizadores en traspatio, mediante secciones como catálogo de plantas y recomendaciones de cuidado. Con ello se fortalecen las competencias del módulo de desarrollo para dispositivos móviles a través del diseño, implementación y prueba de una solución enfocada a uso en smartphone.</p>
+        </div>
+    </section>
+
+    <footer class="pie">
+        <p>Proyecto Transversal - Jardines Polinizadores en Traspatio © 2026</p>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
